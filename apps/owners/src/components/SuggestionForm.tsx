@@ -72,12 +72,12 @@ export default function SuggestionForm() {
   return (
     <section
       id="suggest"
-      className="bg-white dark:bg-stone-950/70 border border-primary-200 dark:border-stone-800 rounded-xl shadow-lg p-8 scroll-mt-24"
+      className="bg-white dark:bg-stone-950/70 border border-primary-200 dark:border-stone-800 rounded-xl shadow-lg p-8 scroll-mt-24 max-w-3xl mx-auto"
     >
       <h3 className="text-2xl font-bold text-primary-900 dark:text-stone-100 mb-2">
         ✏️ Spot an Error? Suggest a Correction
       </h3>
-      <p className="text-sm text-primary-800 dark:text-stone-200 mb-6 max-w-3xl">
+      <p className="text-sm text-primary-800 dark:text-stone-200 mb-6">
         This guide is only as good as its sources. If something here is wrong, out of date, or
         missing, quote the line, say what it should be, and cite the section if you have it.
         We&rsquo;ll check it against the documents.
@@ -102,7 +102,7 @@ export default function SuggestionForm() {
           action="/api/suggest"
           method="POST"
           onSubmit={handleSubmit}
-          className="space-y-4 max-w-3xl"
+          className="space-y-4"
         >
           {status === "error" && errorMessage && (
             <div

@@ -105,27 +105,6 @@ export default function RightsPage() {
           </div>
         </div>
 
-        {/* Alert Box */}
-        <div className="mb-12 bg-primary-600 dark:bg-primary-800 border-l-4 border-primary-800 dark:border-primary-500 rounded-lg p-6 max-w-[64ch] mx-auto">
-          <h3 className="text-xl font-bold text-white mb-3">
-            ⚖️ VF&nbsp;Law has been to federal court with an Oak&nbsp;Hill owner
-          </h3>
-          <p className="text-primary-50 dark:text-stone-200 mb-4">
-            In <em>Porras v. Vial&nbsp;Fotheringham LLP</em> (D.&nbsp;Or. 2015), an Oak&nbsp;Hill
-            homeowner sued the HOA's law firm under the Fair Debt Collection Practices&nbsp;Act.
-            The court held that HOA assessments, and the fees and costs VF&nbsp;Law adds to them,
-            are "debts" under that Act, so the federal rules for debt collectors apply when
-            VF&nbsp;Law collects from owners here.
-          </p>
-          <p className="text-primary-50 dark:text-stone-200">
-            The court also noted there was <strong>no evidence homeowners were ever given
-            notice</strong> of the HOA's 2009 Collection Resolution. The Board adopted new
-            collection and fine resolutions in 2012 (see{" "}
-            <a href="/documents" className="underline">Documents</a>). If a notice relies on
-            one of them, ask for proof it was delivered to your lot.
-          </p>
-        </div>
-
         {/* Content Sections */}
         <div className="space-y-8">
           {/* Governance Hierarchy */}
@@ -149,7 +128,9 @@ export default function RightsPage() {
               </li>
             </ol>
             <p className="mt-4 text-primary-700 dark:text-stone-300 text-sm italic max-w-none text-center">
-              A rule is only as strong as the document that authorizes it. Not everything the Board sends out carries the same weight.
+              A rule is only as strong as the document that authorizes it, and <strong>defective notices
+              have gone out before</strong>.<br />For example, the 2025 paint notices cited no CC&R section and told owners to
+              use "licensed and insured painters," a requirement that isn't in any governing document.
             </p>
           </section>
 
@@ -494,6 +475,24 @@ export default function RightsPage() {
                 </p>
               </a>
             )}
+          </div>
+
+          {/* VF Law and federal debt rules */}
+          <div className="bg-primary-600 dark:bg-primary-800 border-l-4 border-primary-800 dark:border-primary-500 rounded-lg p-6 max-w-3xl mx-auto">
+            <h3 className="text-xl font-bold text-white mb-3">
+              ⚖️ When VF&nbsp;Law attempts to collect from Oak&nbsp;Hill homeowners, federal debt rules apply
+            </h3>
+            <p className="text-primary-50 dark:text-stone-200 mb-4">
+              When an Oak&nbsp;Hill owner sued VF&nbsp;Law, the HOA's law firm, it argued that
+              federal debt-collection law didn't apply. In 2015, a federal court disagreed. It
+              ruled that the HOA assessments, fees and costs VF&nbsp;Law was collecting count as
+              "debts" under that law. Be advised, when VF&nbsp;Law collects from Oak&nbsp;Hill homeowners,
+              it has to follow the federal rules for debt collectors.
+            </p>
+            <p className="text-sm text-primary-50 dark:text-stone-300">
+              <em>Porras v. Vial&nbsp;Fotheringham LLP</em> (VF&nbsp;Law's former name), D.&nbsp;Or.
+              2015.
+            </p>
           </div>
 
           {/* Corrections */}
